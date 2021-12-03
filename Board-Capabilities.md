@@ -1,14 +1,14 @@
 This page contains information and notes on each attachment currently implemented on the virtual car.
 ## Attachments
 SMCE Implements most sensors exposed in the Smartcar shield library, and tries to emulate them, though do note that these are likely to not match the real world.  
-* [OmniVision Camera](#omni)
+* [OmniVision Camera](#OmniVision)
 * [Ethernet](#ethernet)
 * [Uart](#uart)
 * [MQTT](#MQTT)
 * [Print](#print)
 * [SD](#sdcard-v13)
 
-### omni
+### OmniVision
 Pins: 12,14,13 - 25,26,27  
 Class: `BrushedMotor`  
 Notes:
