@@ -9,10 +9,9 @@ SMCE Implements most sensors exposed in the Smartcar shield library, and tries t
 * [SD](#sdcard-v13)
 
 ### OmniVision
-Pins: 12,14,13 - 25,26,27  
-Class: `BrushedMotor`  
+Class: `OV767X`  
 Notes:
-* Use `smartcarlib::pins::v2::leftMotorPins` and `smartcarlib::pins::v2::rightMotorPins` in the ctor to get the right pins.
+* Use `OV767X::begin(resolution, format, fps)` and `OV767X::end()` to start and end the camera feed. 
 * `BrushedMotor::setSpeed` take a percentage from 0 to 100, in the emulator this percentage translates to a target speed.
 
 ### Infrared distance sensor
