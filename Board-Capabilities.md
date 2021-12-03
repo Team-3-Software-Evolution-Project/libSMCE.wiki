@@ -1,18 +1,14 @@
 This page contains information and notes on each attachment currently implemented on the virtual car.
 ## Attachments
 SMCE Implements most sensors exposed in the Smartcar shield library, and tries to emulate them, though do note that these are likely to not match the real world.  
-* [Wifi](#wifi)
+* [OmniVision Camera](#omni)
+* [Ethernet](#ethernet)
+* [Uart](#uart)
+* [MQTT](#MQTT)
+* [Print](#print)
 * [SD](#sdcard-v13)
-* [Infrared](#infrared-distance-sensor)
-* [Ultrasonic](#ultrasonic-distance-sensor)
-* [Odometer](#odometer)
-* [Gyroscope](#gyroscope)
-* [Camera](#camera)
-* [Unsupported](#unsupported-attachments)
-* [Networking](#networking)
 
-### Motor
-Amount: 2  
+### omni
 Pins: 12,14,13 - 25,26,27  
 Class: `BrushedMotor`  
 Notes:
