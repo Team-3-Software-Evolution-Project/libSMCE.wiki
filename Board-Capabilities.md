@@ -11,8 +11,12 @@ SMCE Implements most sensors exposed in the Smartcar shield library, and tries t
 ### OmniVision
 Class: `OV767X`  
 Notes:
+* SMCE support the use of OV767X OmniVision camera feed. 
 * Use `OV767X::begin(resolution, format, fps)` and `OV767X::end()` to start and end the camera feed. 
-* `BrushedMotor::setSpeed` take a percentage from 0 to 100, in the emulator this percentage translates to a target speed.
+* Use `OV767X::width()` and `OV767X::height()` to get the width and height of the camera feed. 
+* Use `V767X::bitsPerPixel()` and `OV767X::bytesPerPixel()` to get expected bit and byte rates. 
+* ´OV767X::readFrame(buffer)´ is used to read.....
+* `OV767X::horizontalFlip()`, `OV767X::noHorizontalFlip()`, `OV767X::verticalFlip()` and `OV767X::noVerticalFlip()` are used to change the orientation of the image. 
 
 ### Infrared distance sensor
 Amount: 4  
